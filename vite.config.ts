@@ -7,6 +7,7 @@ import {VitePWA} from 'vite-plugin-pwa';
 
 export default defineConfig(() => {
   return {
+    base: '/foliopdf2/',
     plugins: [
       react(),
       tailwindcss(),
@@ -14,7 +15,7 @@ export default defineConfig(() => {
         registerType: 'autoUpdate',
         includeAssets: ['icon.svg', 'apple-touch-icon.png', 'pwa-192x192.png', 'pwa-512x512.png', 'pwa-maskable-512x512.png'],
         manifest: {
-          id: '/',
+          id: '/foliopdf2/',
           name: 'FolioPDF — Lector PDF',
           short_name: 'FolioPDF',
           description: 'Lector de PDF para Android con modo oscuro, lectura fluida ampliable y acceso rápido a tus documentos anclados.',
@@ -22,25 +23,25 @@ export default defineConfig(() => {
           background_color: '#0E1116',
           display: 'standalone',
           orientation: 'portrait-primary',
-          start_url: '/',
-          scope: '/',
+          start_url: '/foliopdf2/',
+          scope: '/foliopdf2/',
           lang: 'es',
           categories: ['productivity', 'books', 'utilities'],
           icons: [
             {
-              src: '/pwa-192x192.png',
+              src: '/foliopdf2/pwa-192x192.png',
               sizes: '192x192',
               type: 'image/png',
               purpose: 'any',
             },
             {
-              src: '/pwa-512x512.png',
+              src: '/foliopdf2/pwa-512x512.png',
               sizes: '512x512',
               type: 'image/png',
               purpose: 'any',
             },
             {
-              src: '/pwa-maskable-512x512.png',
+              src: '/foliopdf2/pwa-maskable-512x512.png',
               sizes: '512x512',
               type: 'image/png',
               purpose: 'maskable',
