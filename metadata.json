@@ -1,0 +1,6 @@
+{
+  "name": "Folio PDF",
+  "description": "Lector de PDF para Android con modo oscuro predeterminado, lectura fluida tipo Liquid Mode con texto ampliable y gestión de archivos recientes anclables.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
