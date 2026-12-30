@@ -703,7 +703,7 @@ export default function App() {
             role="dialog"
             aria-modal="true"
             aria-label="Imprimir PDF"
-            className="animate-sheet-up w-full max-w-md rounded-t-3xl bg-white p-5 pb-safe text-[#14181F] shadow-2xl dark:bg-[#151A22] dark:text-[#E8ECF2] peach:bg-[#FDF4EA] peach:text-[#2E2018] md:rounded-3xl"
+            className="animate-sheet-up w-full max-w-lg rounded-t-3xl bg-white p-5 pb-safe text-[#14181F] shadow-2xl dark:bg-[#151A22] dark:text-[#E8ECF2] peach:bg-[#FDF4EA] peach:text-[#2E2018] md:rounded-3xl"
             onClick={(e) => e.stopPropagation()}
           >
             <div className="flex items-start justify-between gap-3">
@@ -740,10 +740,10 @@ export default function App() {
                 onClick={() => {
                   window.setTimeout(() => setPrintFallback(null), 150);
                 }}
-                className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl bg-[#1D4ED8] px-4 text-xs font-semibold text-white transition-opacity hover:opacity-95 dark:bg-[#60A5FA] dark:text-[#0E1116] peach:bg-[#9A5533] peach:text-[#FDF4EA]"
+                className="inline-flex min-h-[44px] min-w-0 items-center justify-center gap-2 rounded-xl bg-[#1D4ED8] px-4 py-2.5 text-xs font-semibold text-white transition-opacity hover:opacity-95 dark:bg-[#60A5FA] dark:text-[#0E1116] peach:bg-[#9A5533] peach:text-[#FDF4EA] whitespace-nowrap"
               >
-                <ExternalLink className="h-4 w-4" />
-                Abrir PDF para imprimir
+                <ExternalLink className="h-4 w-4 shrink-0" />
+                <span>Abrir PDF para imprimir</span>
               </a>
               <a
                 href={printFallback.url}
@@ -751,10 +751,10 @@ export default function App() {
                 onClick={() => {
                   window.setTimeout(() => setPrintFallback(null), 150);
                 }}
-                className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl bg-[#ECEFF4] px-4 text-xs font-semibold text-[#14181F] transition-colors hover:bg-[#DFE5EE] dark:bg-[#1D2430] dark:text-[#E8ECF2] dark:hover:bg-[#273041] peach:bg-[#ECD8C5] peach:text-[#2E2018]"
+                className="inline-flex min-h-[44px] min-w-0 items-center justify-center gap-2 rounded-xl bg-[#ECEFF4] px-4 py-2.5 text-xs font-semibold text-[#14181F] transition-colors hover:bg-[#DFE5EE] dark:bg-[#1D2430] dark:text-[#E8ECF2] dark:hover:bg-[#273041] peach:bg-[#ECD8C5] peach:text-[#2E2018] peach:hover:bg-[#E2C8B0] whitespace-nowrap"
               >
-                <Download className="h-4 w-4" />
-                Descargar PDF
+                <Download className="h-4 w-4 shrink-0" />
+                <span>Descargar PDF</span>
               </a>
             </div>
           </div>
@@ -770,7 +770,7 @@ export default function App() {
             role="dialog"
             aria-modal="true"
             aria-label="Carpeta del archivo"
-            className="animate-sheet-up w-full max-w-md rounded-t-3xl bg-white p-5 pb-safe text-[#14181F] shadow-2xl dark:bg-[#151A22] dark:text-[#E8ECF2] peach:bg-[#FDF4EA] peach:text-[#2E2018] md:rounded-3xl"
+            className="animate-sheet-up w-full max-w-lg rounded-t-3xl bg-white p-5 pb-safe text-[#14181F] shadow-2xl dark:bg-[#151A22] dark:text-[#E8ECF2] peach:bg-[#FDF4EA] peach:text-[#2E2018] md:rounded-3xl"
             onClick={(e) => e.stopPropagation()}
           >
             <div className="flex items-start justify-between gap-3">
@@ -812,10 +812,10 @@ export default function App() {
                   setFolderModal(null);
                   handleOpenFilePicker();
                 }}
-                className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl bg-[#1D4ED8] px-4 text-xs font-semibold text-white transition-opacity hover:opacity-95 dark:bg-[#60A5FA] dark:text-[#0E1116] peach:bg-[#9A5533] peach:text-[#FDF4EA]"
+                className="inline-flex min-h-[44px] min-w-0 items-center justify-center gap-2 rounded-xl bg-[#1D4ED8] px-4 py-2.5 text-xs font-semibold text-white transition-opacity hover:opacity-95 dark:bg-[#60A5FA] dark:text-[#0E1116] peach:bg-[#9A5533] peach:text-[#FDF4EA] whitespace-nowrap"
               >
-                <FolderOpen className="h-4 w-4" />
-                Explorar carpetas
+                <FolderOpen className="h-4 w-4 shrink-0" />
+                <span>Explorar carpetas</span>
               </button>
               {folderModal.doc && folderModal.url && (
                 <a
@@ -824,10 +824,10 @@ export default function App() {
                   onClick={() => {
                     window.setTimeout(() => setFolderModal(null), 150);
                   }}
-                  className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl bg-[#ECEFF4] px-4 text-xs font-semibold text-[#14181F] transition-colors hover:bg-[#DFE5EE] dark:bg-[#1D2430] dark:text-[#E8ECF2] dark:hover:bg-[#273041] peach:bg-[#ECD8C5] peach:text-[#2E2018]"
+                  className="inline-flex min-h-[44px] min-w-0 items-center justify-center gap-2 rounded-xl bg-[#ECEFF4] px-4 py-2.5 text-xs font-semibold text-[#14181F] transition-colors hover:bg-[#DFE5EE] dark:bg-[#1D2430] dark:text-[#E8ECF2] dark:hover:bg-[#273041] peach:bg-[#ECD8C5] peach:text-[#2E2018] peach:hover:bg-[#E2C8B0] whitespace-nowrap"
                 >
-                  <Download className="h-4 w-4" />
-                  Guardar en Descargas
+                  <Download className="h-4 w-4 shrink-0" />
+                  <span>Guardar en Descargas</span>
                 </a>
               )}
             </div>

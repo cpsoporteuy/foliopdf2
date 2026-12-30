@@ -359,19 +359,19 @@ export const LibraryView: React.FC<LibraryViewProps> = React.memo(({
               <button
                 type="button"
                 onClick={onOpenFilePicker}
-                className="inline-flex min-h-[40px] items-center gap-2 rounded-xl bg-[#1D4ED8] px-4 text-xs font-semibold text-white transition-opacity hover:opacity-95 dark:bg-[#60A5FA] dark:text-[#0E1116]"
+                className="inline-flex min-h-[42px] shrink-0 items-center justify-center gap-2 rounded-xl bg-[#1D4ED8] px-4 text-xs font-semibold text-white transition-opacity hover:opacity-95 dark:bg-[#60A5FA] dark:text-[#0E1116] peach:bg-[#9A5533] peach:text-[#FDF4EA] whitespace-nowrap"
               >
-                <FolderOpen className="h-4 w-4" />
-                Abrir PDF
+                <FolderOpen className="h-4 w-4 shrink-0" />
+                <span>Abrir PDF</span>
               </button>
               {documents.length === 0 && (
                 <button
                   type="button"
                   onClick={onRestoreSamples}
-                  className="inline-flex min-h-[40px] items-center gap-2 rounded-xl bg-[#ECEFF4] px-4 text-xs font-semibold text-[#14181F] hover:bg-[#DFE5EE] dark:bg-[#1D2430] dark:text-[#E8ECF2] dark:hover:bg-[#273041] peach:bg-[#ECD8C5] peach:text-[#2E2018]"
+                  className="inline-flex min-h-[42px] shrink-0 items-center justify-center gap-2 rounded-xl bg-[#ECEFF4] px-4 text-xs font-semibold text-[#14181F] hover:bg-[#DFE5EE] dark:bg-[#1D2430] dark:text-[#E8ECF2] dark:hover:bg-[#273041] peach:bg-[#ECD8C5] peach:text-[#2E2018] peach:hover:bg-[#E2C8B0] whitespace-nowrap"
                 >
-                  <RotateCcw className="h-4 w-4" />
-                  Cargar ejemplos
+                  <RotateCcw className="h-4 w-4 shrink-0" />
+                  <span>Cargar ejemplos</span>
                 </button>
               )}
             </div>

@@ -405,23 +405,23 @@ export const ReaderView: React.FC<ReaderViewProps> = ({
         }`}
       >
         {/* Reading progress hairline */}
-        <div className="h-[2px] w-full bg-[#14181F]/8 dark:bg-[#E8ECF2]/8">
+        <div className="h-[2px] w-full bg-[#14181F]/8 dark:bg-[#E8ECF2]/8 peach:bg-[#7A4E33]/12">
           <div
-            className="h-full bg-[#1D4ED8] transition-[width] duration-200 dark:bg-[#60A5FA]"
+            className="h-full bg-[#1D4ED8] transition-[width] duration-200 dark:bg-[#60A5FA] peach:bg-[#9A5533]"
             style={{ width: `${progressPct}%` }}
           />
         </div>
 
         <div className="mx-auto flex h-14 max-w-5xl items-center justify-between gap-2 px-3 sm:px-4">
           {/* Liquid vs Original segmented switcher */}
-          <div className="inline-flex shrink-0 items-center rounded-xl bg-[#ECEFF4] p-1 dark:bg-[#1D2430]">
+          <div className="inline-flex shrink-0 items-center rounded-xl bg-[#ECEFF4] p-1 dark:bg-[#1D2430] peach:bg-[#ECD8C5]">
             <button
               type="button"
               onClick={() => handleModeSwitch('liquid')}
               className={`min-h-[36px] rounded-lg px-3 text-xs font-semibold transition-colors whitespace-nowrap ${
                 mode === 'liquid'
-                  ? 'bg-white text-[#1D4ED8] shadow-xs dark:bg-[#0E1116] dark:text-[#60A5FA]'
-                  : 'text-[#5A6475] hover:text-[#14181F] dark:text-[#939FAE] dark:hover:text-[#E8ECF2]'
+                  ? 'bg-white text-[#1D4ED8] shadow-xs dark:bg-[#0E1116] dark:text-[#60A5FA] peach:bg-[#FDF4EA] peach:text-[#9A5533]'
+                  : 'text-[#5A6475] hover:text-[#14181F] dark:text-[#939FAE] dark:hover:text-[#E8ECF2] peach:text-[#705545] peach:hover:text-[#2E2018]'
               }`}
             >
               Fluido
@@ -431,8 +431,8 @@ export const ReaderView: React.FC<ReaderViewProps> = ({
               onClick={() => handleModeSwitch('original')}
               className={`min-h-[36px] rounded-lg px-3 text-xs font-semibold transition-colors whitespace-nowrap ${
                 mode === 'original'
-                  ? 'bg-white text-[#1D4ED8] shadow-xs dark:bg-[#0E1116] dark:text-[#60A5FA]'
-                  : 'text-[#5A6475] hover:text-[#14181F] dark:text-[#939FAE] dark:hover:text-[#E8ECF2]'
+                  ? 'bg-white text-[#1D4ED8] shadow-xs dark:bg-[#0E1116] dark:text-[#60A5FA] peach:bg-[#FDF4EA] peach:text-[#9A5533]'
+                  : 'text-[#5A6475] hover:text-[#14181F] dark:text-[#939FAE] dark:hover:text-[#E8ECF2] peach:text-[#705545] peach:hover:text-[#2E2018]'
               }`}
             >
               Original
@@ -441,7 +441,7 @@ export const ReaderView: React.FC<ReaderViewProps> = ({
 
           {/* Contextual controls for active reading mode */}
           {mode === 'liquid' ? (
-            <div className="flex items-center gap-1">
+            <div className="flex shrink-0 items-center gap-1">
               <button
                 type="button"
                 onClick={() =>
@@ -451,17 +451,17 @@ export const ReaderView: React.FC<ReaderViewProps> = ({
                   })
                 }
                 aria-label="Reducir letra"
-                className="flex h-10 w-10 items-center justify-center rounded-xl text-[#14181F] hover:bg-[#ECEFF4] dark:text-[#E8ECF2] dark:hover:bg-[#1D2430]"
+                className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl text-[#14181F] hover:bg-[#ECEFF4] dark:text-[#E8ECF2] dark:hover:bg-[#1D2430] peach:text-[#2E2018] peach:hover:bg-[#ECD8C5]"
               >
-                <Minus className="h-4 w-4" />
+                <Minus className="h-4 w-4 shrink-0" />
               </button>
               <button
                 type="button"
                 onClick={() => setControlsOpen(true)}
                 aria-label="Abrir ajustes de letra y lectura fluida"
-                className="inline-flex min-h-[40px] items-center gap-1.5 rounded-xl bg-[#ECEFF4] px-3 text-xs font-semibold text-[#14181F] transition-colors hover:bg-[#DFE5EE] dark:bg-[#1D2430] dark:text-[#E8ECF2] dark:hover:bg-[#273041] whitespace-nowrap"
+                className="inline-flex min-h-[40px] shrink-0 items-center gap-1.5 rounded-xl bg-[#ECEFF4] px-3 text-xs font-semibold text-[#14181F] transition-colors hover:bg-[#DFE5EE] dark:bg-[#1D2430] dark:text-[#E8ECF2] dark:hover:bg-[#273041] peach:bg-[#ECD8C5] peach:text-[#2E2018] peach:hover:bg-[#E2C8B0] whitespace-nowrap"
               >
-                <Type className="h-4 w-4" />
+                <Type className="h-4 w-4 shrink-0" />
                 <span className="font-num">{scalePercent} %</span>
               </button>
               <button
@@ -473,25 +473,25 @@ export const ReaderView: React.FC<ReaderViewProps> = ({
                   })
                 }
                 aria-label="Agrandar letra"
-                className="flex h-10 w-10 items-center justify-center rounded-xl text-[#14181F] hover:bg-[#ECEFF4] dark:text-[#E8ECF2] dark:hover:bg-[#1D2430]"
+                className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl text-[#14181F] hover:bg-[#ECEFF4] dark:text-[#E8ECF2] dark:hover:bg-[#1D2430] peach:text-[#2E2018] peach:hover:bg-[#ECD8C5]"
               >
-                <Plus className="h-4 w-4" />
+                <Plus className="h-4 w-4 shrink-0" />
               </button>
             </div>
           ) : (
-            <div className="flex items-center gap-1">
+            <div className="flex shrink-0 items-center gap-1">
               <button
                 type="button"
                 onClick={() => setOriginalZoom((z) => Math.max(0.75, Math.round((z - 0.25) * 100) / 100))}
                 aria-label="Alejar"
-                className="flex h-10 w-10 items-center justify-center rounded-xl text-[#14181F] hover:bg-[#ECEFF4] dark:text-[#E8ECF2] dark:hover:bg-[#1D2430]"
+                className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl text-[#14181F] hover:bg-[#ECEFF4] dark:text-[#E8ECF2] dark:hover:bg-[#1D2430] peach:text-[#2E2018] peach:hover:bg-[#ECD8C5]"
               >
-                <Minus className="h-4 w-4" />
+                <Minus className="h-4 w-4 shrink-0" />
               </button>
               <button
                 type="button"
                 onClick={() => setOriginalZoom(1)}
-                className="font-num min-h-[40px] rounded-xl px-2 text-xs font-semibold text-[#5A6475] hover:bg-[#ECEFF4] hover:text-[#14181F] dark:text-[#939FAE] dark:hover:bg-[#1D2430] dark:hover:text-[#E8ECF2]"
+                className="font-num min-h-[40px] shrink-0 rounded-xl px-2 text-xs font-semibold text-[#5A6475] hover:bg-[#ECEFF4] hover:text-[#14181F] dark:text-[#939FAE] dark:hover:bg-[#1D2430] dark:hover:text-[#E8ECF2] peach:text-[#705545] peach:hover:bg-[#ECD8C5] peach:hover:text-[#2E2018] whitespace-nowrap"
               >
                 {Math.round(originalZoom * 100)} %
               </button>
@@ -499,9 +499,9 @@ export const ReaderView: React.FC<ReaderViewProps> = ({
                 type="button"
                 onClick={() => setOriginalZoom((z) => Math.min(2.5, Math.round((z + 0.25) * 100) / 100))}
                 aria-label="Acercar"
-                className="flex h-10 w-10 items-center justify-center rounded-xl text-[#14181F] hover:bg-[#ECEFF4] dark:text-[#E8ECF2] dark:hover:bg-[#1D2430]"
+                className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl text-[#14181F] hover:bg-[#ECEFF4] dark:text-[#E8ECF2] dark:hover:bg-[#1D2430] peach:text-[#2E2018] peach:hover:bg-[#ECD8C5]"
               >
-                <Plus className="h-4 w-4" />
+                <Plus className="h-4 w-4 shrink-0" />
               </button>
               {theme === 'dark' && (
                 <button
@@ -518,13 +518,13 @@ export const ReaderView: React.FC<ReaderViewProps> = ({
                       : 'Invertir páginas para lectura nocturna'
                   }
                   title={preferences.invertOriginalInDark ? 'Fondo nocturno activo' : 'Invertir fondo'}
-                  className={`flex h-10 w-10 items-center justify-center rounded-xl transition-colors ${
+                  className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-xl transition-colors ${
                     preferences.invertOriginalInDark
                       ? 'bg-[#60A5FA]/15 text-[#60A5FA]'
                       : 'text-[#939FAE] hover:bg-[#1D2430] hover:text-[#E8ECF2]'
                   }`}
                 >
-                  <Contrast className="h-4 w-4" />
+                  <Contrast className="h-4 w-4 shrink-0" />
                 </button>
               )}
             </div>
@@ -534,7 +534,7 @@ export const ReaderView: React.FC<ReaderViewProps> = ({
           <button
             type="button"
             onClick={() => setOutlineOpen(true)}
-            className="font-num hidden min-h-[40px] shrink-0 items-center rounded-xl px-2.5 text-xs font-medium text-[#5A6475] hover:bg-[#ECEFF4] hover:text-[#14181F] sm:inline-flex dark:text-[#939FAE] dark:hover:bg-[#1D2430] dark:hover:text-[#E8ECF2] whitespace-nowrap"
+            className="font-num hidden min-h-[40px] shrink-0 items-center rounded-xl px-2.5 text-xs font-medium text-[#5A6475] hover:bg-[#ECEFF4] hover:text-[#14181F] sm:inline-flex dark:text-[#939FAE] dark:hover:bg-[#1D2430] dark:hover:text-[#E8ECF2] peach:text-[#705545] peach:hover:bg-[#ECD8C5] peach:hover:text-[#2E2018] whitespace-nowrap"
           >
             {currentPage} / {pageCount}
           </button>
